@@ -1,0 +1,30 @@
+﻿.app {
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+.container {
+  width: min(100% - 2rem, var(--container-width));
+  margin: 0 auto;
+}
+
+.section {
+  padding: var(--section-padding) 0;
+  scroll-margin-top: 6rem;
+}
+
+.section__inner {
+  display: grid;
+  gap: var(--spacing-6);
+}
+
+.grid {
+  display: grid;
+  gap: var(--spacing-5);
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding-bottom: 88px;
+  }
+}

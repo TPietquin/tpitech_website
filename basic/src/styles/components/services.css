@@ -1,0 +1,22 @@
+﻿.service-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-3);
+}
+
+.service-card__price {
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.service-card__description {
+  color: var(--color-muted);
+  margin-bottom: var(--spacing-4);
+}
+
+.service-card__meta {
+  font-weight: 600;
+  color: var(--color-secondary);
+}

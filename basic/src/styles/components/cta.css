@@ -1,0 +1,36 @@
+﻿.floating-cta {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.75rem 1rem 1rem;
+  pointer-events: none;
+}
+
+.floating-cta__inner {
+  max-width: var(--container-width, 1120px);
+  margin: 0 auto;
+  pointer-events: auto;
+}
+
+.floating-cta__button {
+  width: 100%;
+  border-radius: 999px;
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  padding: 0.9rem 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.12);
+}
+
+@media (min-width: 769px) {
+  .floating-cta {
+    display: none;
+  }
+}

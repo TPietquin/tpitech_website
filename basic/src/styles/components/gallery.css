@@ -1,0 +1,4 @@
+﻿.gallery-item img {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}

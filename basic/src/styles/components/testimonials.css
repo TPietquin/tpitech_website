@@ -1,0 +1,60 @@
+﻿.reviews-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+  text-decoration: none;
+  margin-bottom: var(--spacing-4);
+}
+
+.reviews-badge__stars {
+  font-size: 0.9rem;
+  color: #f59e0b;
+}
+
+.reviews-badge__stars::before {
+  content: "\2605\2605\2605\2605\2605";
+}
+
+.reviews-badge__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.reviews-badge__score {
+  font-weight: 700;
+  color: var(--color-secondary);
+  font-size: 0.9rem;
+}
+
+.reviews-badge__source {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.testimonial-card__text {
+  color: var(--color-muted);
+  margin-bottom: var(--spacing-4);
+}
+
+.testimonial-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.testimonial-card__name {
+  font-weight: 700;
+}
+
+.testimonial-card__tag {
+  font-size: 0.85rem;
+  color: var(--color-accent);
+  font-weight: 600;
+}

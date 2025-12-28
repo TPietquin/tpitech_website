@@ -1,0 +1,27 @@
+﻿.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-5);
+  border: 1px solid rgba(233, 30, 99, 0.08);
+  box-shadow: var(--shadow-card);
+}
+
+.about__callout ul {
+  display: grid;
+  gap: var(--spacing-2);
+}
+
+.about__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  color: var(--color-muted);
+}
+
+.about__icon {
+  width: 16px;
+  height: 16px;
+  margin-top: 0.2rem;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}

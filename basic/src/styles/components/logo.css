@@ -1,0 +1,29 @@
+﻿.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.logo__image {
+  height: 64px;       /* ajuste si tu veux plus grand */
+  width: auto;
+  display: block;
+}
+
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.logo__name {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.logo__baseline {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
